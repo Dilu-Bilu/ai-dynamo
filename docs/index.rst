@@ -77,6 +77,7 @@ Quickstart
    KV Router A/B Testing <benchmarks/kv-router-ab-testing.md>
    SLA Planner (Autoscaling) Quickstart <planner/sla_planner_quickstart>
    Logging <observability/logging.md>
+   Metrics <observability/metrics.md>
    Health Checks <observability/health-checks.md>
    Tuning Disaggregated Serving Performance <performance/tuning.md>
    Writing Python Workers in Dynamo <development/backend-guide.md>
