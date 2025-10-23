@@ -4,6 +4,7 @@
 """Common base classes and utilities for engine tests (vLLM, TRT-LLM, etc.)"""
 
 import logging
+import os
 from collections.abc import Mapping
 from typing import Any, Dict, Optional
 
@@ -13,7 +14,9 @@ from tests.utils.client import send_request
 from tests.utils.engine_process import EngineConfig, EngineProcess
 
 DEFAULT_TIMEOUT = 10
-SERVE_TEST_DIR = "/workspace/tests/serve"
+
+DYNAMO_HOME = os.environ.get("DYNAMO_HOME", "/workspace")
+SERVE_TEST_DIR = os.path.join(DYNAMO_HOME, "tests", "serve")
 
 
 def run_serve_deployment(
